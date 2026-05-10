@@ -1,0 +1,39 @@
+.container {
+    width: 76%;
+    margin: 10px auto;
+    background-color: #ececec;
+}
+
+
+.navbar {
+    background-color: #333;
+    padding: 22px 10px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+    font-size: 18px;
+}
+
+.navbar a:hover {
+    color: #ddd;
+}
+
+
+.hero {
+    padding: 25px 0;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-left: 0;
+    color: black;
+}
+
+.hero p {
+    font-size: 24px;
+    color: #666;
+    margin-left: 25px;
+}
